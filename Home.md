@@ -5,6 +5,8 @@ Welcome to the Deep-Travels wiki!
 ![image](https://github.com/user-attachments/assets/8f1babb4-3d18-41aa-bc16-0196eb352fb6)
 ![image](https://github.com/user-attachments/assets/ebadc3c5-0a0a-4f5e-9707-06b0f6a829d0)
 ![image](https://github.com/user-attachments/assets/94e68ead-2f50-4643-9da5-7d91e15e2975)
+![image](https://github.com/user-attachments/assets/3b7a738c-ae6b-42f2-a5b6-fb0142d67f54)
+
 
 
 
